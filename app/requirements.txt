@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+celery[redis]>=5.4,<6
+sqlalchemy>=2.0,<3
+psycopg2-binary>=2.9,<3
+
+# instrumentations are installed by opentelemetry-bootstrap in Dockerfile
+opentelemetry-distro
+opentelemetry-exporter-otlp
